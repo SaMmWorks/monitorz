@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@theme inline {
+  --font-sans: var(--font-body), ui-monospace, monospace;
+  --font-heading: var(--font-display), Georgia, serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: #f3ecdf;
+  --foreground: #2b2620;
+  --card: #f3ecdf;
+  --card-foreground: #2b2620;
+  --primary: #9e4a2f;
+  --primary-foreground: #f3ecdf;
+  --secondary: #e9e0cd;
+  --secondary-foreground: #2b2620;
+  --muted: #e9e0cd;
+  --muted-foreground: #7d7265;
+  --accent: #e9e0cd;
+  --accent-foreground: #2b2620;
+  --destructive: #9e4a2f;
+  --border: #d4c7af;
+  --input: #d4c7af;
+  --ring: #2b2620;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
